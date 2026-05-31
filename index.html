@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculador de média</title>
+    <style>
+        body{
+            background-color: rgb(248, 243, 243);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+        h1{
+            color: rgb(163, 69, 69);
+        }
+        .container{
+            min-height: 220px;
+            padding: 20px;
+            margin: 0 auto;
+            justify-content: center;
+            background-color: rgba(2, 2, 3, 0.937);
+            width: fit-content;
+            text-align: center;
+            border-radius: 8px;
+            border: 5px solid red;
+            
+        }
+        #nota {
+            display: block;
+            margin: 15px auto;
+            padding: 8px;
+            border-radius: 8px;
+            border: 2px solid red;
+            background-color: rgb(243, 241, 241);
+            text-align: center;
+            font-size: 15px;
+            width: 200px;
+        }
+        .btn-add, .btn-cal{
+            margin-top: 25px;
+            color: #ec0c0c;
+            background-color: rgb(243, 241, 241);
+            border-radius: 8px;
+            font-size: 15px;
+            justify-content: center;
+            cursor: pointer;
+            font-family: cursive;
+        }
+        .btn-add:hover, .btn-cal:hover {
+            background: rgba(185, 30, 30, 0.7);
+        }
+        .res, .add{
+            color: white;
+        }
+        .aprovado {
+            color: #00BFFF;
+        }
+        .reprovado {
+            color: #ec0c0c;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Calculadora de Notas</h1>
+        <input type="number" id="nota" placeholder="Digite sua nota">
+        <button class="btn-add" onclick="adicionarNota()">Adicionar</button>
+        <button class="btn-cal" onclick="calcular()">Calcular</button>
+        <div class="add" id="notas-adicionadas"></div>
+        <div class="res" id="resultado"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
